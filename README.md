@@ -75,33 +75,6 @@ shahriar-memory/
 
 ---
 
-## 🚀 How to Publish on GitHub Pages (Step-by-Step)
+##  (IM)
 
-*(Following the tutorial in the assignment video: https://www.youtube.com/watch?v=ZH01Fozn40M)*
-
-1. **Create a GitHub account** (if you don't already have one) at [github.com](https://github.com/).
-2. **Create a new repository**:
-   - Repository name: `shahriar-memory` (or any name you prefer).
-   - Visibility: **Public**.
-   - Do NOT add a README or .gitignore (leave empty).
-3. **Upload all files**:
-   - In GitHub, click **Upload files** or use Git CLI:
-     ```bash
-     git init
-     git add .
-     git commit -m "Initial commit of My Memory Book"
-     git branch -M main
-     git remote add origin https://github.com/<your-username>/<your-repo-name>.git
-     git push -u origin main
-     ```
-   - *Ensure `index.html` is in the root directory.*
-4. **Enable GitHub Pages**:
-   - Go to your repository on GitHub.
-   - Click **Settings** (gear icon) -> **Pages** (in the left sidebar).
-   - Under **Build and deployment** -> **Source**: select **Deploy from a branch**.
-   - Under **Branch**: select `main` (or `master`) and folder `/ (root)`, then click **Save**.
-5. **Get Your Live URL**:
-   - Wait 1 to 2 minutes. Refresh the Settings -> Pages page.
-   - You will see: *"Your site is live at `https://<your-username>.github.io/<your-repo-name>/`"*.
-6. **Submit on Moodle**:
-   - Copy that exact live URL and paste it into Moodle before the deadline!
+ive URL and paste it into Moodle before the deadline!
