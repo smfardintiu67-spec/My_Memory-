@@ -77,4 +77,4 @@ shahriar-memory/
 
 ##  (IM)
 
-ive URL and paste it into Moodle before the deadline!
+The live URL is located on the right side of the page; click it to view my journey.
